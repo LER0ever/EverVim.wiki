@@ -17,12 +17,12 @@ Additionally, YouCompleteMe requires some extra packages:
 
 ##### > Ubuntu, Linux Mint and other Ubuntu derivatives
 ```bash
-sudo apt install -y git curl python3-pip exuberant-ctags cmake gcc g++
+sudo apt install -y git curl python3-pip exuberant-ctags cmake gcc gcc-g++
 ```
 
 ##### > ArchLinux, Manjaro and other Arch derivatives
 ```bash
-sudo pacman -S git curl python pip ctags cmake gcc g++
+sudo pacman -S git python-pip ctags cmake gcc-multilib
 ```
 
 ##### > AOSC OS
