@@ -4,6 +4,8 @@
 ![evervim-header](http://i.imgur.com/yUVLKmB.png "EverVim with VimR on macOS")
 ##### NeoVim-Gtk on Linux Mint
 ![startify-neovim-gtk-mint](http://i.imgur.com/h6ucLQm.png)
+##### NeoVim Terminal on Chrome OS with Crouton
+![startify-neovim-chromeos](http://i.imgur.com/459rieA.png)
 ##### NeoVim on Windows Subsystem for Linux
 ![evervim_on_wsl](http://i.imgur.com/9sae8pV.png)
 ### Editing Vimrc
