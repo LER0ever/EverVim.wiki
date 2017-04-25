@@ -61,8 +61,7 @@ nvim +PlugInstall
 - Wait for the plugin installation to finish
 
 ### 5. And you're all set
-Restart vim and code your life.
-
+Restart vim and ![](https://img.shields.io/badge/Code%20Your%20Life%20With-EverVim-bd93f9.svg?style=flat-square)
 
 
 
