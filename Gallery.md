@@ -7,7 +7,9 @@
 ##### NeoVim Terminal on Chrome OS with Crouton
 ![startify-neovim-chromeos](http://i.imgur.com/459rieA.png)
 ##### NeoVim on Windows Subsystem for Linux
-![evervim_on_wsl](http://i.imgur.com/9sae8pV.png)
+![startify-neovim-wsl](http://i.imgur.com/EDuRbFg.png)
+##### GVim on Windows
+![startify-gvim-windows](http://i.imgur.com/0nUG4ps.png)
 ### Editing Vimrc
 ##### NeoVim Terminal
 ![evervimterm](http://i.imgur.com/lQVWBTH.png)
