@@ -1,4 +1,4 @@
-## Gallary of EverVim ScreenShots
+## Gallery of EverVim ScreenShots
 
 #### VimR on macOS
 ![evervim-header](http://i.imgur.com/yUVLKmB.png "EverVim with VimR on macOS")
