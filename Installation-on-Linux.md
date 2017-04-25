@@ -1,10 +1,10 @@
 # Prerequisites
-### Font!
+### 1. Font!
 Install **Knack Nerd Font Mono**, a patched Hack font from [here (click to download)](https://github.com/ryanoasis/nerd-fonts/raw/master/patched-fonts/Hack/Regular/complete/Knack%20Regular%20Nerd%20Font%20Complete%20Mono.ttf). 
 
 To make sure you have the font installed, run `fc-list | grep "Knack"`, and you should see the path of the Knack font. If not, try `fc-cache` to refresh the font cache.
 
-### Packages
+### 2. Packages
 Currently EverVim needs the following packages to work on Linux.
 * git
 * curl
@@ -34,4 +34,35 @@ pkcon install git ctags gcc cmake pip
 ```bash
 sudo eopkg install git ctags python3 pip cmake gcc g++ 
 ```
+
+# Installation
+### 3. Clone the repo to ~/.EverVim
+```
+git clone https://github.com/LER0ever/EverVim ~/.EverVim
+```
+
+### 4. Run the installation script
+```bash
+cd ~/.EverVim
+sh Boot-EverVim.sh
+```
+after the script finished
+
+### Install the plugins
+##### The terminal way
+```bash
+nvim +PlugInstall
+# or vim +PlugInstall
+```
+
+##### The GUI way
+- Open you Vim GUI: GVim, neovim-qt, nvim-gtk, VimR, MacVim
+- Type `:PlugInstall`, hit enter
+- Wait for the plugin installation to finish
+
+### 5. And you're all set
+Restart vim and code your life.
+
+
+
 
