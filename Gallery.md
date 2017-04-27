@@ -2,6 +2,8 @@
 ### Startup Screen
 ##### VimR on macOS
 ![evervim-header](http://i.imgur.com/yUVLKmB.png "EverVim with VimR on macOS")
+##### Oni on Manjaro (with example oni config)
+![evervim-oni-manjaro](http://i.imgur.com/Ubr6qRq.png)
 ##### NeoVim-Gtk on Linux Mint
 ![startify-neovim-gtk-mint](http://i.imgur.com/h6ucLQm.png)
 ##### NeoVim Terminal on Chrome OS with Crouton
