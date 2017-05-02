@@ -25,11 +25,6 @@ sudo apt install -y git curl python3-pip exuberant-ctags cmake gcc g++
 sudo pacman -S git python-pip ctags cmake gcc-multilib
 ```
 
-##### > AOSC OS
-```bash
-pkcon install git ctags gcc cmake pip
-```
-
 #### > Solus
 ```bash
 sudo eopkg install git ctags python3 pip cmake gcc g++ 
