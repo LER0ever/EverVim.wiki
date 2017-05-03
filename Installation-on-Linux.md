@@ -27,7 +27,8 @@ sudo pacman -S git python-pip ctags cmake gcc-multilib
 
 #### > Solus
 ```bash
-sudo eopkg install git ctags python3 pip cmake gcc g++ 
+sudo eopkg install -c system.devel
+sudo eopkg install git python3 pip
 ```
 
 # Installation
