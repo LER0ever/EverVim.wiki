@@ -1,0 +1,7 @@
+[Home](https://github.com/LER0ever/EverVim/wiki)  
+[Gallery](https://github.com/LER0ever/EverVim/wiki/Gallery)  
+[Installation on Linux](https://github.com/LER0ever/EverVim/wiki/Installation-on-Linux)  
+[Installation on macOS](https://github.com/LER0ever/EverVim/wiki/Installation-on-macOS)  
+[Installation on Windows](https://github.com/LER0ever/EverVim/wiki/Installation-on-Windows)  
+[Plugins](https://github.com/LER0ever/EverVim/wiki/Plugins)  
+[Uninstall EverVim](https://github.com/LER0ever/EverVim/wiki/Uninstall-EverVim)
