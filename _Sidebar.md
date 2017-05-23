@@ -1,3 +1,4 @@
+![EverVim Wiki](https://img.shields.io/badge/Wiki-EverVim-bd93f9.svg?style=flat-square)  
 [Home](https://github.com/LER0ever/EverVim/wiki)  
 [Gallery](https://github.com/LER0ever/EverVim/wiki/Gallery)  
 [Installation on Linux](https://github.com/LER0ever/EverVim/wiki/Installation-on-Linux)  
