@@ -4,6 +4,8 @@ Install **Knack Nerd Font Mono**, a patched Hack font from [here (click to downl
 
 To make sure you have the font installed, run `fc-list | grep "Knack"`, and you should see the path of the Knack font. If not, try `fc-cache` to refresh the font cache.
 
+If you plan to use EverVim in a terminal, you will need to set the terminal font to **Knack Nerd Font** or some other patched icon fonts.
+
 ### 1. Packages
 Currently EverVim needs the following packages to work on Linux.
 * git
