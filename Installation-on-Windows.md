@@ -8,6 +8,8 @@ _**Note that** this font is a slightly different version compared to the one in 
 ##### > Precompiled Vim
 The Vim binary from `tuxproject.de` ships with full feature. You can download it here: [tuxproject.de/projects/vim](https://tuxproject.de/projects/vim/)
 
+_Note that this copy of Vim does not ship with Lua dynamic library. If you need to use NeoComplete, you'll need to download a msvc version of Lua53.dll [here](http://luabinaries.sourceforge.net/download.html) (Use `Lua-5.3.3_Win*-bin.zip` according to your Vim arch.)_
+
 ##### > Precompiled NeoVim with NeoVim-Qt
 Latest neovim can be downloaded from the official CI build. Please see their Wiki for details: [neovim/neovim/wiki/Installing-Neovim#windows](https://github.com/neovim/neovim/wiki/Installing-Neovim#windows)
 
