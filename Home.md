@@ -1,1 +1,1 @@
-Welcome to the EverVim wiki!
+![](http://i.imgur.com/pLrFZRb.png)
