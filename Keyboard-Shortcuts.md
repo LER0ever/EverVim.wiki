@@ -52,13 +52,14 @@
 
 ## EverVim Specific Command
 
-| Keycode      | Mode | [Command]Description                                                                    |
-| ;            | N    | [:] Start to type command without holding Shift                                         |
-| `<Leader>ac` | N    | Apply current config and re-source vimrc                                                |
-| `<Leader>ec` | N    | Edit EverVim Config ~/.EverVim.vimrc                                                    |
-| w!!          | C    | **Write to the file even when you forget to sudo**                                      |
-| `<Leader>te` | N    | [:tabe term://$SHELL] Open terminal from current working dir in a new tab (neovim only) |
-| Escape       | T    | [`<C-\><C-n>`] return to normal mode from terminal (neovim only)                        |
+| Keycode      | Mode  | [Command]Description                                                                    |
+| :---:        | :---: | :---:                                                                                   |
+| ;            | N     | [:] Start to type command without holding Shift                                         |
+| `<Leader>ac` | N     | Apply current config and re-source vimrc                                                |
+| `<Leader>ec` | N     | Edit EverVim Config ~/.EverVim.vimrc                                                    |
+| w!!          | C     | **Write to the file even when you forget to sudo**                                      |
+| `<Leader>te` | N     | [:tabe term://$SHELL] Open terminal from current working dir in a new tab (neovim only) |
+| Escape       | T     | [`<C-\><C-n>`] return to normal mode from terminal (neovim only)                        |
 
 ## Plugin Functions
 
