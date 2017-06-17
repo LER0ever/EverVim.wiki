@@ -37,10 +37,12 @@ Try typing the following in command mode
 | H            | N     | Move to previous tab                                                   |
 | L            | N     | Move to next tab                                                       |
 | Y            | N     | [y$]Yank from the cursor to the end of the line                        |
-| `<C-W>h`     | N     | Focus to the left window/pane                                          |
-| `<C-W>l`     | N     | Focus to the right window/pane                                         |
-| `<C-W>j`     | N     | Focus to the window/pane below                                         |
-| `<C-W>k`     | N     | Focus to the window/pane above                                         |
+| `<C-h>`      | N     | [`<C-W>h`] Focus to the left window/pane                                          |
+| `<C-l>`      | N     | [`<C-W>l`] Focus to the right window/pane                                         |
+| `<C-j>`      | N     | [`<C-W>j`] Focus to the window/pane below                                         |
+| `<C-k>`      | N     | [`<C-W>k`] Focus to the window/pane above                                         |
+| `<Leader>hh` | N     | [`1<C-W>w`] Focus to the first left window (usually NERDTree)                      |
+| `<Leader>ll` | N     | [`1<C-W>b`] Focus to the first right window (usually TagBar)                       |
 | ,,w          | N     | **EasyMotion: Move downwards to anywhere within two keystrokes**       |
 | ,,b          | N     | **EastMotion: Move upwards to anywhere within two keystrokes**         |
 | zl           | N     | [zL] Scroll content to the right                                       |
