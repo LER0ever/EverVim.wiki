@@ -1,6 +1,6 @@
 
-## Help yourself
-**Your can view all the keyboard shortcut within EverVim with the help to CtrlSF!**
+#### Help yourself
+**Your can view all the keyboard shortcut within EverVim with the help to CtrlSF!**  
 Try typing the following in command mode
 ###### Look up core keybindings
 `:CtrlSF map ~/.EverVim/core`
