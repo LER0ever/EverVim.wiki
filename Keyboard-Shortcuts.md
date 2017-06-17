@@ -15,7 +15,7 @@ Try typing the following in command mode
 ## Vim Basics !
 
 | Keycode | Mode  | [Command]Description                              |
-| :---:   | :---: | :---:                                             |
+| :---:   | :---: | :---                                              |
 | h       | N     | Move cursor one char left                         |
 | j       | N     | [gj]Move cursor one char down                     |
 | k       | N     | [gk]Move cursor one char up                       |
@@ -33,7 +33,7 @@ Try typing the following in command mode
 > The default Leader key is `,` comma!
 
 | Keycode      | Mode  | [Command]Description                                                   |
-| :---:        | :---: | :---:                                                                  |
+| :---:        | :---: | :---                                                                   |
 | H            | N     | Move to previous tab                                                   |
 | L            | N     | Move to next tab                                                       |
 | Y            | N     | [y$]Yank from the cursor to the end of the line                        |
@@ -65,7 +65,7 @@ Try typing the following in command mode
 ## EverVim Specific Command
 
 | Keycode      | Mode  | [Command]Description                                                                    |
-| :---:        | :---: | :---:                                                                                   |
+| :---:        | :---: | :---                                                                                    |
 | ;            | N     | [:] Start to type command without holding Shift                                         |
 | `<Leader>ac` | N     | Apply current config and re-source vimrc                                                |
 | `<Leader>ec` | N     | Edit EverVim Config ~/.EverVim.vimrc                                                    |
@@ -77,7 +77,7 @@ Try typing the following in command mode
 ## Plugin Functions
 
 | Keycode      | Mode  | [Command]Description                                    |
-| :---:        | :---: | :---:                                                   |
+| :---:        | :---: | :---                                                    |
 | `<Leader>bb` | N     | [BookmarkToggle] Toggle bookmarks with Vim-Bookmark     |
 | `<Leader>bi` | N     | [BookmarkAnnotate] Annotate Bookmark                    |
 | `<Leader>ba` | N     | [BookmarkShowAll] List all bookmarks for current buffer |
