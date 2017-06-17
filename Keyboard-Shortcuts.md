@@ -1,4 +1,14 @@
 
+## Help yourself
+**Your can view all the keyboard shortcut within EverVim with the help to CtrlSF!**
+Try typing the following in command mode
+###### Look up core keybindings
+`:CtrlSF map ~/.EverVim/core`
+###### Look up plugins keybindings
+`:CtrlSF map ~/.EverVim/plugins`
+###### List all key mappings
+`:CtrlSF map ~/.EverVim`
+
 #### Mode notation
 > N: Normal, I: Insert, V: Visual, C: Command, T: Terminal
 
@@ -58,11 +68,14 @@
 | `<Leader>ac` | N     | Apply current config and re-source vimrc                                                |
 | `<Leader>ec` | N     | Edit EverVim Config ~/.EverVim.vimrc                                                    |
 | w!!          | C     | **Write to the file even when you forget to sudo**                                      |
+| `<Leader>tn` | N     | [:tabnew +Startify] Open a new tab instance                                                                 |
 | `<Leader>te` | N     | [:tabe term://$SHELL] Open terminal from current working dir in a new tab (neovim only) |
 | Escape       | T     | [`<C-\><C-n>`] return to normal mode from terminal (neovim only)                        |
 
 ## Plugin Functions
 
-| Keycode | Mode  | [Command]Description |
-| :---:   | :---: | :---:                |
-
+| Keycode      | Mode  | [Command]Description                                    |
+| :---:        | :---: | :---:                                                   |
+| `<Leader>bb` | N     | [BookmarkToggle] Toggle bookmarks with Vim-Bookmark     |
+| `<Leader>bi` | N     | [BookmarkAnnotate] Annotate Bookmark                    |
+| `<Leader>ba` | N     | [BookmarkShowAll] List all bookmarks for current buffer |
