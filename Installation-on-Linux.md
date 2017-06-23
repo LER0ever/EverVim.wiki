@@ -10,10 +10,10 @@ If you plan to use EverVim in a terminal, you will need to set the terminal font
 Currently EverVim needs the following packages to work on Linux.
 * git
 * curl
-* python3 & pip
 * exuberant-ctags (or universal ctags)
 
 Additionally, YouCompleteMe requires some extra packages:
+* python3 & pip
 * cmake
 * gcc
 
@@ -33,7 +33,14 @@ sudo eopkg install -c system.devel
 sudo eopkg install git python3 pip
 ```
 
-# Installation
+# Automatic Installation
+### 2. Execute! in the terminal
+```bash
+curl -sLf https://raw.githubusercontent.com/LER0ever/EverVim/master/Boot-EverVim.sh | bash
+```
+After the above, **open your vim/neovim** and the plugin initiation should automatically starts.
+
+# Manual Installation
 ### 2. Clone the repo to ~/.EverVim
 ```
 git clone https://github.com/LER0ever/EverVim ~/.EverVim
@@ -47,16 +54,10 @@ sh Boot-EverVim.sh
 after the script finished
 
 ### 4.Install the plugins
-##### The terminal way ...
-```bash
-nvim +PlugInstall
-# or vim +PlugInstall
-```
+Plugin installation should be automatically triggered during first boot  
+So just open your favorite vim/neovim client and wait for vim-plug to finish its job.  
+If not, `:PlugInstall`.
 
-##### or The GUI way
-- Open you Vim GUI: GVim, neovim-qt, nvim-gtk
-- Type `:PlugInstall`, hit enter
-- Wait for the plugin installation to finish
 
 ### 5. And you're all set
 Restart vim and ![](https://img.shields.io/badge/Code%20Your%20Life%20With-EverVim-bd93f9.svg?style=flat-square)
