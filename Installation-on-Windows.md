@@ -33,6 +33,7 @@ git clone https://github.com/LER0ever/EverVim ~\.EverVim
 cd ~\.EverVim
 .\Boot-EverVim.ps1
 ```
+If you encounter an "Unauthorized access" error, please try `set-ExecutionPolicy RemoteSigned`.
 
 ### 5.Install the plugins
 - Open you Vim GUI: GVim, neovim-qt
