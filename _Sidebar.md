@@ -6,4 +6,5 @@
 ##### [Installation on Windows](https://github.com/LER0ever/EverVim/wiki/Installation-on-Windows)  
 ##### [Keyboard Shortcuts](https://github.com/LER0ever/EverVim/wiki/Keyboard-Shortcuts)  
 ##### [Plugins](https://github.com/LER0ever/EverVim/wiki/Plugins)  
+##### [Changelog](https://github.com/LER0ever/EverVim/wiki/Changelog)  
 ##### [Uninstall EverVim](https://github.com/LER0ever/EverVim/wiki/Uninstall-EverVim)
