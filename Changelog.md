@@ -11,6 +11,7 @@ Changelog since last release:
     - `<Ctrl>p` on Unix will now map to FZF :Files
     - On Windows, the fuzzy finder is still CtrlP :(
 - Automatically initiate the plugin installation if bundle folder does not exists
+- Physics-based Smooth Scrolling, enable using variable `g:evervim_smooth_scrolling`
 - Respect terminal cursor shape for NeoVim (won't change your I-beam to block any more)
 - Add options to sync NERDTree views and focus across tabs, use `g:evervim_nerdtree_tabs_sync`
 - Additional Plugins can be defined in ~/.EverVim.bundles
@@ -83,6 +84,7 @@ Changelog since last release:
 
 ### Documentation
 - Add Wiki page for Keyboard Shortcuts
+- Add Wiki page for Changelog
 
 ### Fixes
 - Turn indentline off in VimTutor
