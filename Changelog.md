@@ -30,6 +30,7 @@ Changelog since last release:
 - Add goyo.vim and limelight to help focusing on the contents
 - Add support for adding and updating a copyright header in code comments, use `<Leader>eh`
 - Show search results as you type, thanks to incsearch.vim
+- Show replace results as you type, thanks to vim-over
 - Disable folding on Agit diff and Startup screen
 - Add support for showing a warning line at column 80
 
