@@ -24,7 +24,7 @@ sudo apt install -y git curl python3-pip exuberant-ctags cmake gcc g++
 
 ##### > ArchLinux, Manjaro and other Arch derivatives
 ```bash
-sudo pacman -S git python-pip ctags cmake gcc-multilib
+sudo pacman -S git python-pip ctags cmake gcc
 ```
 
 #### > Solus
