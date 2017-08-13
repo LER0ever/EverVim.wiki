@@ -1,7 +1,12 @@
 # Gallery of EverVim ScreenShots
-### Startup Screen
-##### VimR on macOS
-![evervim-header](http://i.imgur.com/yUVLKmB.png "EverVim with VimR on macOS")
+##### Startup screen on Manjaro
+![evervim-startup](http://i.imgur.com/959ZHi8.png)
+##### EverVim editing my personal blog
+![evervim-blog-edit](http://i.imgur.com/ciBUkFo.png)
+
+* * *
+
+### Older Shots
 ##### Oni on Manjaro (with example oni config)
 ![evervim-oni-manjaro](http://i.imgur.com/Ubr6qRq.png)
 ##### NeoVim-Gtk on Linux Mint
@@ -17,6 +22,5 @@
 ![evervimterm](http://i.imgur.com/lQVWBTH.png)
 ##### GVim
 ![evervimgui](http://i.imgur.com/s8ga2Cv.png)
-
-### Older Shots
+##### Molokai Theme
 ![evervimold](http://i.imgur.com/l8oK1Mj.png)
