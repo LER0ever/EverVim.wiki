@@ -4,10 +4,11 @@
 Create `~/.EverVim.vimrc` for any local
 customizations.
 
-For example, to override the default color schemes:
+For example, to override the default color schemes, define the following variables in ~/.EverVim.vimrc:
 
 ```bash
-    echo colorscheme ir_black  >> ~/.EverVim.vimrc
+    let g:evervim_color_theme = "Dracula"
+    let g:evervim_airline_theme = "Dracula"
 ```
 
 ### Before File
@@ -39,12 +40,12 @@ EverVim contains a curated set of popular vim plugins, colors, snippets and synt
 
 ## Adding new plugins
 
-Edit`~/.EverVim.vimrc` for any additional bundles.
+Edit`~/.EverVim.bundles` for any additional bundles.
 
 To add a new plugin, just add one line for each bundle you want to install. The line should start with the word "Plug" followed by a string of either the vim.org project name or the githubusername/githubprojectname. For example, the github project [FredKSchott/CoVim](https://github.com/FredKSchott/CoVim) can be added with the following command
 
 ```bash
-    echo Plug \'FredKSchott/CoVim\' >> ~/.EverVim.vimrc
+    echo Plug \'FredKSchott/CoVim\' >> ~/.EverVim.bundles
 ```
 
 Once new plugins are added, they have to be installed.
