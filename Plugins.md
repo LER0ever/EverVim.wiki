@@ -30,8 +30,8 @@ For a list of available EverVim specific customization options, look at the `~/.
 
 These two mappings can themselves be customized by setting the following in .vimrc.before.local:
 ```bash
-    let g:evervim_edit_config_mapping='<Leader>ev'
-    let g:evervim_apply_config_mapping='<Leader>sv'
+    let g:evervim_edit_config_mapping='<Leader>ec'
+    let g:evervim_apply_config_mapping='<Leader>ac'
 ```
 
 # Plugins
