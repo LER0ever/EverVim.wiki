@@ -1,11 +1,10 @@
 # Gallery of EverVim ScreenShots
-##### Startup screen on Manjaro
-![evervim-startup](http://i.imgur.com/959ZHi8.png)
-##### EverVim editing my personal blog
-![evervim-blog-edit](http://i.imgur.com/ciBUkFo.png)
+##### Startup screen on Windows
+![evervim-startup](http://i.imgur.com/XubHlSD.png)
+##### EverVim editing the Neovim-Gtk project
+![evervim-edit](http://i.imgur.com/iNnK96g.png)
 
-* * *
-
+<!-- For anyone who is interested ...
 ### Older Shots
 ##### Oni on Manjaro (with example oni config)
 ![evervim-oni-manjaro](http://i.imgur.com/Ubr6qRq.png)
@@ -24,3 +23,4 @@
 ![evervimgui](http://i.imgur.com/s8ga2Cv.png)
 ##### Molokai Theme
 ![evervimold](http://i.imgur.com/l8oK1Mj.png)
+-->
