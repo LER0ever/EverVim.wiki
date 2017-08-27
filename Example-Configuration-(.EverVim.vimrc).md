@@ -1,10 +1,6 @@
-> This Wiki is a Work In Progress!
+It's not exactly an example, but the one I personal use, just for reference.
 
-## The Startup Screen
-By default, Startify should give you an overview about your vim version/flavor, your system/distro, and some details on EverVim.
-
-
-## Example .EverVim.vimrc
+## .EverVim.vimrc
 ```vim
 " All of them, for testing purpose
 let g:evervim_bundle_groups=[
@@ -38,14 +34,22 @@ let g:evervim_bundle_groups=[
             \ 'swift'
             \ ]
 
-let g:ycm_rust_src_path = "/home/everette/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/src"
+if !WINDOWS()
+    let g:ycm_rust_src_path = "/home/everette/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/src"
+endif
+
 " Color Theme
-let g:evervim_color_theme="onedark"
-let g:evervim_airline_theme="onedark"
+let g:evervim_color_theme="pencil"
+let g:evervim_airline_theme="pencil"
+let g:evervim_light_background=1
 
 " Fonts
-let g:evervim_font="FuraCode Nerd Font Mono"
-let g:evervim_font_size = "16"
+if WINDOWS()
+    let g:evervim_font="Knack NF"
+else
+    let g:evervim_font="FuraCode Nerd Font Mono"
+endif
+let g:evervim_font_size = "12"
 
 " Header constants for generating and updating the comment header
 let g:header_field_author = 'LER0ever'
