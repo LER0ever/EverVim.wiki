@@ -34,14 +34,18 @@ let g:evervim_bundle_groups=[
             \ 'swift'
             \ ]
 
-if !WINDOWS()
-    let g:ycm_rust_src_path = "/home/everette/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/src"
-endif
-
 " Color Theme
-let g:evervim_color_theme="pencil"
-let g:evervim_airline_theme="pencil"
-let g:evervim_light_background=1
+" If it's beyond dusk, I use dark theme.
+" Other wise, a lighter theme will be chosen.
+let cur_hour = str2nr(strftime("%H", localtime()))
+if cur_hour > 18 || cur_hour < 8
+    let g:evervim_color_theme="onedark"
+    let g:evervim_airline_theme="onedark"
+else
+    let g:evervim_color_theme="pencil"
+    let g:evervim_airline_theme="pencil"
+    let g:evervim_light_background=1
+endif
 
 " Fonts
 if WINDOWS()
@@ -49,7 +53,7 @@ if WINDOWS()
 else
     let g:evervim_font="FuraCode Nerd Font Mono"
 endif
-let g:evervim_font_size = "12"
+let g:evervim_font_size = "18"
 
 " Header constants for generating and updating the comment header
 let g:header_field_author = 'LER0ever'
@@ -64,5 +68,10 @@ let g:evervim_hybrid_linenumber = 1
 " 80 Column Warning
 " Shows a magenta line at column 81 only for those lines that exceeds 80
 let g:evervim_80_column_warning = 1
+
+" Rustup path for Racer-based completion
+if !WINDOWS()
+    let g:ycm_rust_src_path = "/home/everette/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/src"
+endif
 
 ```
