@@ -38,7 +38,7 @@ let g:evervim_bundle_groups=[
 " If it's beyond dusk, I use dark theme.
 " Other wise, a lighter theme will be chosen.
 let cur_hour = str2nr(strftime("%H", localtime()))
-if cur_hour > 18 || cur_hour < 8
+if cur_hour >= 18 || cur_hour <= 8
     let g:evervim_color_theme="onedark"
     let g:evervim_airline_theme="onedark"
 else
@@ -73,5 +73,4 @@ let g:evervim_80_column_warning = 1
 if !WINDOWS()
     let g:ycm_rust_src_path = "/home/everette/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/src"
 endif
-
 ```
