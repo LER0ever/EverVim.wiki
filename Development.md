@@ -1,4 +1,7 @@
 ## Current TODOs
+- [ ] Documentation!
+  - [ ] FAQ
+  - [ ] Plugin Docs
 - [ ] AutoCompletion
   - [x] Drop NeoComplCache
   - [ ] Add Deoplete support
