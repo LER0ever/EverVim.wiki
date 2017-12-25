@@ -1,4 +1,4 @@
-It's not exactly an example, but the one I personal use, just for reference.
+It's not exactly an example, but the one I personally use, just for reference.
 
 ## .EverVim.vimrc
 ```vim
