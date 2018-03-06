@@ -25,7 +25,8 @@ If you need tagbar support, you'll need to install ctags for Windows from [here 
 # Installation
 ### 3. Clone the repo to ~/.EverVim (in PowerShell)
 ```powershell
-git clone https://github.com/LER0ever/EverVim ~\.EverVim
+cd ~
+git clone https://github.com/LER0ever/EverVim .EverVim
 ```
 
 ### 4. Run the installation script (in Administrator's PowerShell !!!)
