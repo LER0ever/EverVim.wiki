@@ -37,6 +37,10 @@ cd ~\.EverVim
 If you encounter an "Unauthorized access" error, please try `set-ExecutionPolicy RemoteSigned`.
 
 ### 5.Install the plugins
+Download the latest appveyor artifact, which contains latest plugins and precompiled binary for windows
+Extract the zip, and copy the bundle folder to .EverVim/bundle
+
+or alternatively, you can install the plugin manually
 - Open you Vim GUI: GVim, neovim-qt
 - Type `:PlugInstall`, hit enter
 - Wait for the plugin installation to finish
