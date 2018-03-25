@@ -1,6 +1,6 @@
 # Prerequisites
 ### 0. Font!
-Install **Knack Nerd Font Mono (Knack_NF)**, a patched Hack font from [here (click to download)](https://github.com/ryanoasis/nerd-fonts/raw/master/patched-fonts/Hack/Regular/complete/Knack%20Regular%20Nerd%20Font%20Complete%20Mono%20Windows%20Compatible.ttf)
+Install **Knack Nerd Font Mono (Knack_NF)**, a patched Hack font from [here (click to download)](https://github.com/ryanoasis/nerd-fonts/raw/v1.2.0/patched-fonts/Hack/Regular/complete/Knack%20Regular%20Nerd%20Font%20Complete%20Mono%20Windows%20Compatible.ttf)
 
 _**Note that** this font is a slightly different version compared to the one in Linux/macOS installation instruction. The font name is renamed to Knack_NF for the sake of Windows_
 
