@@ -41,8 +41,7 @@ If you encounter an "Unauthorized access" error, please try `set-ExecutionPolicy
 - Type `:PlugInstall`, hit enter
 - Wait for the plugin installation to finish
 
-**Alternatively**, if you are under problematic network environment (say for some reason cannot connect to Github), you can use the precompiled bundle archive from Appveyor autobuild:
-[Latest appveyor artifact](https://ci.appveyor.com/api/projects/LER0ever/EverVim/artifacts/EverVim-bundle-win32.zip), which contains latest plugins and precompiled binary for windows
+_**Alternatively**_, if you are under problematic network environment (say for some reason cannot connect to Github), you can use the precompiled bundle archive from Appveyor autobuild:  [Latest appveyor artifact](https://ci.appveyor.com/api/projects/LER0ever/EverVim/artifacts/EverVim-bundle-win32.zip)  
 Extract the zip, and copy the bundle folder to .EverVim/bundle
 
 ### 6. And you're all set
