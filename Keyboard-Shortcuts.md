@@ -75,4 +75,4 @@ Try typing the following in command mode
 | Escape       | T     | [`<C-\><C-n>`] return to normal mode from terminal (neovim only)                        |
 
 ## Plugin Functions
-Press <Space> for keymap guide.
+Press Space for keymap guide.
