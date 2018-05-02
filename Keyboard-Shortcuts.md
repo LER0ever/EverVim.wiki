@@ -75,9 +75,4 @@ Try typing the following in command mode
 | Escape       | T     | [`<C-\><C-n>`] return to normal mode from terminal (neovim only)                        |
 
 ## Plugin Functions
-
-| Keycode      | Mode  | [Command]Description                                    |
-| :---:        | :---: | :---                                                    |
-| `<Leader>bb` | N     | [BookmarkToggle] Toggle bookmarks with Vim-Bookmark     |
-| `<Leader>bi` | N     | [BookmarkAnnotate] Annotate Bookmark                    |
-| `<Leader>ba` | N     | [BookmarkShowAll] List all bookmarks for current buffer |
+Press <Space> for keymap guide.
