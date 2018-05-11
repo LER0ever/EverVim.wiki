@@ -51,4 +51,22 @@ Available Code Completer + Snippet Manager:
 ## Syntax Checker
 EverVim by default ships with ALE, but Syntastic is also just one line of config away.
 
+ALE currently offers a more responsive linting (thanks to Neovim/Vim8 async support), 
+while still lacking some compatibility with a few famous plugins (like YouCompleteMe).
+
+Syntastic, if you don't mind wait for several millisecond after hitting save, works much
+better with existing completion/checking/formating plugins, and most of language plugins
+offers syntastic integration.
+
+If you don't care about asynchronous or found ALE problematic while coding, you can switch
+to syntastic by adding the following line:
+
+```
+let g:evervim_use_syntastic = 1
+```
+
+_By the way, most of EverVim's options are checked using `if exists('g:something')`, so it will
+be activated once you set that variable to any value (even 0!)._
+
+
 > This document is a work in progress.
